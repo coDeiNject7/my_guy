@@ -1,0 +1,29 @@
+- [x] Update pubspec.yaml: Add assets, flutter_launcher_icons dependency, and flutter_icons config.
+- [x] Run flutter pub get.
+- [x] Run flutter pub run flutter_launcher_icons to generate app icons.
+- [x] Modify lib/main.dart: Add SplashApp and SplashScreen with animated logo.
+- [x] Modify splash logo: make it small, center, with rounded edges.
+- [x] Implement word-by-word response display like handwriting, fast.
+- [x] Add keyboard avoidance: chat pushes above when keyboard appears.
+- [x] Ensure API errors display in chat.
+- [x] Add highlight and copy functionality for chat content (hold to select/copy).
+- [x] Fix keyboard issue: ensure chat pushes above keyboard properly when input is tapped.
+- [x] Fix copy functionality: make chat text selectable with highlight, copy, and select all menu.
+- [x] Fix keyboard issue properly: chat content should move above input when keyboard appears.
+- [x] Test all changes.
+- [x] Increase card size in used_tokens_screen.dart
+- [x] Add tracking for input, output, total tokens
+- [x] Add calendar widget to select date
+- [x] Display token usage for selected date: input, output, total
+- [x] Add tracking for days and last hour
+- [x] Add message tracking: total user messages per key, total across all chats
+- [x] Track messages for selected date and last hour
+- [x] Update card UI: black background, thin white border, light white shade inside, clean alignment
+- [x] Make message tracking persistent across the app
+- [x] Add chat sessions with message counts to tokens usage screen
+- [x] Fix doubled message count in chat sessions list (count only user messages)
+- [x] Update add key screen UI: move "currently used key" text to left, put key in card (black bg, thin white border); for used key history, text on left, keys in cards (black bg, thin white border)
+- [x] Update drawer colors: header to #9A3F3F, body to #C1856D, chats background to #FFECC0 with rounded edges for session chats
+- [x] Fix drawer open via menu button: Ensure input unfocus and keyboard hide before opening (match swipe behavior) when input is focused.
+- [x] Add tap-to-dismiss keyboard: When input field is activated and keyboard is active, tapping on the screen should deactivate the keyboard.
+- [x] Add back button unfocus: When only input is focused (keyboard not active), clicking the back button of the mobile should unfocus the input.

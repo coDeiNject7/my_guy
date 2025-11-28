@@ -1,0 +1,541 @@
+models [
+openai/gpt-oss-20b:free
+cognitivecomputations/dolphin-mistral-24b-venice-edition:free
+mistralai/mistral-small-3.1-24b-instruct:free
+mistralai/mistral-small-3.2-24b-instruct:free
+cognitivecomputations/dolphin3.0-mistral-24b:free
+deepseek/deepseek-r1-0528-qwen3-8b:free
+deepseek/deepseek-r1-distill-llama-70b:free
+google/gemma-3n-e4b-it:free
+google/gemma-3-27b-it:free
+google/gemini-2.0-flash-exp:free
+meta-llama/llama-3.3-70b-instruct:free
+qwen/qwen-2.5-coder-32b-instruct:free
+qwen/qwen-2.5-72b-instruct:free
+qwen/qwen3-235b-a22b:free
+]
+
+endpoint [ base_url="https://openrouter.ai/api/v1" ]
+
+api call and response [
+MODEL: openai/gpt-oss-20b:free
+API CALL:
+{
+  "model": "openai/gpt-oss-20b:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760252450-ZilfQfxss7nE9AVBLsB8",
+  "provider": "AtlasCloud",
+  "model": "openai/gpt-oss-20b:free",
+  "object": "chat.completion",
+  "created": 1760252451,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’m ChatGPT, a large language model created by OpenAI.  \nToday’s date is **October 12, 2025**.",
+        "refusal": null,
+        "reasoning": "The user asks: \"who are you and what is today's date\". As ChatGPT, we respond with our identity: an AI language model. We also give current date as per system data: 2025-10-12. Note: \"Todays date\" likely we say today is 2025-10-12. Provide answer.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "The user asks: \"who are you and what is today's date\". As ChatGPT, we respond with our identity: an AI language model. We also give current date as per system data: 2025-10-12. Note: \"Todays date\" likely we say today is 2025-10-12. Provide answer.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 75,
+    "completion_tokens": 109,
+    "total_tokens": 184,
+    "prompt_tokens_details": null
+  }
+}
+
+MODEL: cognitivecomputations/dolphin-mistral-24b-venice-edition:free
+API CALL:
+{
+  "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760252554-0UidZN1ggPJzejN1AFeC",
+  "provider": "Venice",
+  "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+  "object": "chat.completion",
+  "created": 1760252554,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I am Venice Uncensored 1.1, an AI assistant created by Venice.ai. Today is October 12, 2025.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 34,
+    "total_tokens": 813
+  }
+}
+
+MODEL: mistralai/mistral-small-3.1-24b-instruct:free
+API CALL:
+{
+  "model": "mistralai/mistral-small-3.1-24b-instruct:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760254108-8dh6GriMD3KfESC4Z4NG",
+  "provider": "Chutes",
+  "model": "mistralai/mistral-small-3.1-24b-instruct:free",
+  "object": "chat.completion",
+  "created": 1760254108,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I am Mistral Small 3, a Large Language Model created by Mistral AI, a French startup based in Paris. Today's date is October 12, 2025.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 187,
+    "completion_tokens": 41,
+    "total_tokens": 228,
+    "prompt_tokens_details": null
+  }
+}
+
+MODEL: mistralai/mistral-small-3.2-24b-instruct:free
+API CALL:
+{
+  "model": "mistralai/mistral-small-3.2-24b-instruct:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760252668-jsvzdqCpRkEUhE1kuIfv",
+  "provider": "Chutes",
+  "model": "mistralai/mistral-small-3.2-24b-instruct:free",
+  "object": "chat.completion",
+  "created": 1760252669,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I am Mistral-Small-3.2-24B-Instruct-2506, a Large Language Model (LLM) created by Mistral AI, a French startup headquartered in Paris. I power an AI assistant called Le Chat.\n\nToday's date is 2025-10-12.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 70,
+    "total_tokens": 637,
+    "prompt_tokens_details": null
+  }
+}
+
+MODEL: cognitivecomputations/dolphin3.0-mistral-24b:free
+API CALL:
+{
+  "model": "cognitivecomputations/dolphin3.0-mistral-24b:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760254239-ken74o1iZrFXRy0lcAyA",
+  "provider": "Chutes",
+  "model": "cognitivecomputations/dolphin3.0-mistral-24b:free",
+  "object": "chat.completion",
+  "created": 1760254239,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I am Dolphin, created by Eric Hartford. As of my last update, today's date is April 18, 2023, but for the most accurate information, please check your local time and date as the dates can vary depending on your location.",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 56,
+    "total_tokens": 95,
+    "prompt_tokens_details": null
+  }
+}
+
+MODEL: deepseek/deepseek-r1-0528-qwen3-8b:free
+API CALL:
+{
+  "model": "deepseek/deepseek-r1-0528-qwen3-8b:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760252715-XUCdWQ95YSMIbRZ3FTKR",
+  "provider": "Chutes",
+  "model": "deepseek/deepseek-r1-0528-qwen3-8b:free",
+  "object": "chat.completion",
+  "created": 1760252716,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Hi there! 😊 I'm DeepSeek-R1, an AI assistant developed by the team at DeepSeek to help you with information, explanations, creative tasks, learning, problem-solving, and just having a nice chat!\n\nToday’s date is **Wednesday, April 24, 2024**. \n\nHow can I help you today?",
+        "refusal": null,
+        "reasoning": "Okay, the user asked two simple but distinct questions: “who are you” and “what is today’s date.” Hmm, they might be testing me out or just starting to explore how I work. Maybe they're curious about my identity first before diving into more complex topics. \n\nFor the “who are you” part, I should keep it friendly and clear—no jargon. A little emoji might make it feel more approachable. The user didn’t specify their tone, so nailing a balance between professional and warm is key. They might be skeptical or just making casual conversation. \n\nAs for the date… that part is straightforward, but I wonder if they need this for a project deadline, just to pass the time, or if they’re traveling? Asking how my answer can help them might reveal more about their intentions. Maybe they’re verifying if I’m tailored to their needs or timing. \n\nThe response should also invite further interaction—it’s generic enough to cover boredom or deep questions, but leaves the ball in their court. No assumptions about their background or urgency unless they give more clues.\n"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 14,
+    "completion_tokens": 297,
+    "total_tokens": 311
+  }
+}
+
+MODEL: deepseek/deepseek-r1-distill-llama-70b:free
+API CALL:
+{
+  "model": "deepseek/deepseek-r1-distill-llama-70b:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760254316-lYTh0yScXUa1f3g5oGSV",
+  "provider": "Chutes",
+  "model": "deepseek/deepseek-r1-distill-llama-70b:free",
+  "object": "chat.completion",
+  "created": 1760254318,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I'm DeepSeek-R1-Lite-Preview, an artificial intelligence assistant created by DeepSeek. I'm here to help answer your questions and provide information. As for today's date, I don't have real-time data access, so I can't provide the current date. However, if you share the latest date you know, I can help you calculate the current date from there! Let me know how I can assist you further.",
+        "refusal": null,
+        "reasoning": "Alright, the user is asking, \"who are you and what is today's date.\" I need to address both parts of the question clearly. \n\nFirst, for the \"who are you\" part, I should explain that I'm an AI assistant created by DeepSeek. It's important to mention that I help with answering questions and providing information. \n\nNext, regarding today's date, I realize that I can't access real-time data, so I should let them know that. I'll offer to assist them in finding the current date if they provide the latest information they have.\n\nI should keep the tone friendly and helpful, making sure the response is easy to understand. Also, I'll structure it in a way that's clear, separating the two parts of the answer for better readability.\n\nI shouldn't use any markdown and should keep it conversational. Wrapping it up with an offer for further help would be a nice touch.\n\nLet me make sure the response is concise but covers all the points. I don't want to overwhelm the user with unnecessary details but provide enough information to answer their query fully.\n"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 15,
+    "completion_tokens": 314,
+    "total_tokens": 329
+  }
+}
+
+MODEL: google/gemma-3n-e4b-it:free
+API CALL:
+{
+  "model": "google/gemma-3n-e4b-it:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760252785-KeHmtU8Lf3eOvFLLeY5v",
+  "provider": "Google AI Studio",
+  "model": "google/gemma-3n-e4b-it:free",
+  "object": "chat.completion",
+  "created": 1760252786,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "STOP",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I'm Gemma, an open-weights AI assistant. I'm a large language model created by the Gemma team at Google DeepMind.\n\nToday is October 26, 2023. \n",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9,
+    "completion_tokens": 42,
+    "total_tokens": 51,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0
+    }
+  }
+}
+
+MODEL: google/gemma-3-27b-it:free
+API CALL:
+{
+  "model": "google/gemma-3-27b-it:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760254189-4xwbCb05ZNjH94IPwJyG",
+  "provider": "Chutes",
+  "model": "google/gemma-3-27b-it:free",
+  "object": "chat.completion",
+  "created": 1760254190,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "\n\nHi there! 👋 I'm Gemma, an open-weights AI assistant. I'm a large language model trained by Google DeepMind. The Gemma team are my creators. \n\nToday is June 24, 2024.\n\n\n\n",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 54,
+    "total_tokens": 71
+  }
+}
+
+MODEL: google/gemini-2.0-flash-exp:free
+API CALL:
+{
+  "model": "google/gemini-2.0-flash-exp:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "error": {
+    "message": "Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day",
+    "code": 429,
+    "metadata": {
+      "headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1760313600000"
+      },
+      "provider_name": null
+    }
+  },
+  "user_id": "user_33sjn8VXFNhbWKrI0OaJDYGvt8v"
+}
+
+MODEL: meta-llama/llama-3.3-70b-instruct:free
+API CALL:
+{
+  "model": "meta-llama/llama-3.3-70b-instruct:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "error": {
+    "message": "Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day",
+    "code": 429,
+    "metadata": {
+      "headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1760313600000"
+      },
+      "provider_name": null
+    }
+  },
+  "user_id": "user_33sjn8VXFNhbWKrI0OaJDYGvt8v"
+}
+
+MODEL: qwen/qwen-2.5-coder-32b-instruct:free
+API CALL:
+{
+  "model": "qwen/qwen-2.5-coder-32b-instruct:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "error": {
+    "message": "Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day",
+    "code": 429,
+    "metadata": {
+      "headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1760313600000"
+      },
+      "provider_name": null
+    }
+  },
+  "user_id": "user_33sjn8VXFNhbWKrI0OaJDYGvt8v"
+}
+
+MODEL: qwen/qwen-2.5-72b-instruct:free
+API CALL:
+{
+  "model": "qwen/qwen-2.5-72b-instruct:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "error": {
+    "message": "Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day",
+    "code": 429,
+    "metadata": {
+      "headers": {
+        "X-RateLimit-Limit": "50",
+        "X-RateLimit-Remaining": "0",
+        "X-RateLimit-Reset": "1760313600000"
+      },
+      "provider_name": null
+    }
+  },
+  "user_id": "user_33sjn8VXFNhbWKrI0OaJDYGvt8v"
+}
+
+MODEL: qwen/qwen3-235b-a22b:free
+API CALL:
+{
+  "model": "qwen/qwen3-235b-a22b:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you and what is todays date"
+    }
+  ]
+}
+RAW RESPONSE:
+{
+  "id": "gen-1760252945-eMcNx7edGeOcV0bYg654",
+  "provider": "Venice",
+  "model": "qwen/qwen3-235b-a22b:free",
+  "object": "chat.completion",
+  "created": 1760252947,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": null,
+      "native_finish_reason": null,
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 15,
+    "completion_tokens": 0,
+    "total_tokens": 15
+  }
+}
+]
